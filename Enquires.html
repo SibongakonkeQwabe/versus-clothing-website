@@ -1,0 +1,48 @@
+// enquiries.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enquiries - Versus Originals Clothing</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="enquiries.html" class="active">Enquiries</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="enquiries">
+      <h1>Product & Order Enquiries</h1>
+      <p>Have questions about our products from the WhatsApp catalog? Fill out the form below and mention the product name or code for faster assistance.</p>
+      <form action="mailto:info@versusoriginals.co.za" method="post" enctype="text/plain">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="product">Product Name / Code:</label>
+        <input type="text" id="product" name="product" placeholder="E.g., Versus Box Tee" required />
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" rows="6" placeholder="Your question or special request..." required></textarea>
+
+        <button type="submit">Send Enquiry</button>
+      </form>
+      <p>Tip: You can refer to product names exactly as listed in our WhatsApp catalog for a faster response.</p>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 Versus Originals Clothing. All rights reserved.</p>
+  </footer>
+</body>
+</html>
